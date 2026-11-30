@@ -20,21 +20,11 @@
 
 ![Linhas de desenvolvimento e inovação](./visual-pessoal/portfolio.svg)
 
----
 
-![Minha Essência](https://raw.githubusercontent.com/renata-tinoco/renata-tinoco/main/visual-pessoal/titulo-essencia.svg?v=d1b732154d7b)
-
-![Minha essência profissional e pessoal](./visual-pessoal/essencia.svg)
 
 ---
 
 <div align="center">
-
-![Conecte-se Comigo](https://raw.githubusercontent.com/renata-tinoco/renata-tinoco/main/visual-pessoal/titulo-contato.svg?v=d1b732154d7b)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1B24?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renata-tinoco-bry/)
-
----
 
 *Conhecimento que transforma.*
 
