@@ -16,7 +16,7 @@
 
 ---
 
-![Portfólio de Inovação](https://raw.githubusercontent.com/renata-tinoco/renata-tinoco/main/visual-pessoal/titulo-portfolio.svg?v=d1b732154d7b)
+![Portfólio de Inovação](https://raw.githubusercontent.com/renata-tinoco/renata-tinoco/3a0de282b0534d2022bc3fdf09c105d8e10176c0/visual-pessoal/titulo-portfolio.svg)
 
 ![Linhas de desenvolvimento e inovação](./visual-pessoal/portfolio.svg)
 
